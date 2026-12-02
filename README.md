@@ -2,6 +2,8 @@
 
 A personal portfolio connecting geology, natural hazards, GIS and programming. Explore my projects and experience through a draggable ball of 90 keycaps, built with HTML, CSS 3D transforms and vanilla JavaScript.
 
+**[Open the live portfolio](https://ibaad-portfolio-gamma.vercel.app)**
+
 ## Explore
 
 - Public projects: GeoHand, Trishuli Flood Trace, ECG Arrhythmia CNN and my HoloHand fork.
