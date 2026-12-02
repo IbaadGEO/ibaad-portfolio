@@ -1,0 +1,1 @@
+{"name":"ibaad-key-ball","private":true,"type":"module","scripts":{"test":"node scripts/self-check.mjs","dev":"node scripts/serve.mjs"}}
