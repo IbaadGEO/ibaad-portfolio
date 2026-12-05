@@ -29,6 +29,17 @@ npm test
 
 The self-check covers the key layout, focus rotations, navigation targets and core content constraints.
 
+## My year in code
+
+/wrapped/ plays five slides of my public GitHub year in a WebGL shader and exports them as an MP4 in the browser (WebCodecs through [Mediabunny](https://mediabunny.dev/), with a MediaRecorder fallback). The idea and approach come from [Avi Vashishta's GitHub Wrapped](https://www.avivashishta.com/blog/github-wrapped-video-webgl).
+
+The numbers are baked into dist/wrapped/data.json, so the page needs no backend. Refresh them with:
+
+\sh
+npm run wrapped-data
+\\n
+With GITHUB_TOKEN set, languages are weighted by commits; private repositories are always left out.
+
 ## Deploy to Vercel
 
 Import this repository into Vercel. The included `vercel.json` selects the static `dist` directory and skips installation and building. The production branch is `main`.

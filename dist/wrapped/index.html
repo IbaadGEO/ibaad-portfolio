@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Ibaad Sidik's year in code: five slides from public GitHub activity, drawn in a WebGL shader and downloadable as an MP4.">
+  <title>2026 in code — Ibaad Sidik</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&f[]=cabinet-grotesk@400,500,600,700,800,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .wrap-nav{display:flex;justify-content:space-between;align-items:center;padding:24px 48px}
+    .wrapped{max-width:1180px;margin:0 auto;padding:8px 48px 48px;text-align:center}
+    .film{margin:28px auto 0;position:relative}
+    .film canvas{display:block;width:100%;height:auto;border-radius:22px;background:#05060a;box-shadow:0 24px 60px #21283a30}
+    .film.portrait{max-width:min(100%,440px,39svh)}
+    .controls{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:center;justify-content:center;margin:22px 0 0}
+    .controls .key-button{min-height:48px;font-size:15px}
+    .controls input[type=range]{flex:1 1 220px;max-width:420px;accent-color:#0b0c10;min-height:44px}
+    .format{display:inline-flex;border:1px solid #dfe1e9;border-radius:12px;background:#ffffff90;padding:3px}
+    .format button{background:transparent;padding:10px 14px;border-radius:9px;font-weight:800;font-size:14px;min-height:42px}
+    .format button[aria-pressed=true]{background:#0b0c10;color:#fff}
+    .status{min-height:1.5em;color:var(--muted);font-size:14px;margin:12px 0 0}
+    .credit{color:var(--muted);font-size:14px;line-height:1.5;max-width:620px;margin:26px auto 0}
+    .credit a{text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:540px){.wrap-nav{padding:16px 14px}.wrapped{padding:4px 14px 36px}.film{margin-top:20px}.film canvas{border-radius:16px}.controls .key-button{flex:1 1 140px}}
+  </style>
+  <script type="module" src="/wrapped/wrapped.js"></script>
+</head>
+<body>
+  <header class="wrap-nav">
+    <a class="brand" href="/" aria-label="Ibaad Sidik, home"><img src="/logo.svg" alt="ibaad." width="112" height="42"></a>
+    <a class="key-button talk" href="/">Portfolio<span aria-hidden="true">←</span></a>
+  </header>
+  <main class="wrapped">
+    <p class="eyebrow"><span aria-hidden="true" class="dot"></span> LAB <span class="intro-divider">/</span> GITHUB WRAPPED</p>
+    <h1>My <em>2026</em> in code</h1>
+    <p class="intro-text">Five slides from my public GitHub activity, drawn live in a WebGL shader. Download it as an MP4 made in your browser.</p>
+    <figure class="film" id="frame">
+      <canvas id="film" width="1280" height="720" role="img" aria-describedby="summary"></canvas>
+      <figcaption class="sr-only" id="summary">Loading the year's numbers.</figcaption>
+    </figure>
+    <div class="controls">
+      <button class="key-button" id="play" type="button">Play<span aria-hidden="true">▶</span></button>
+      <input id="scrub" type="range" min="0" max="27" step="0.01" value="0" aria-label="Video position">
+      <div class="format" role="group" aria-label="Video shape">
+        <button type="button" data-format="landscape" aria-pressed="true">16:9</button><button type="button" data-format="portrait" aria-pressed="false">9:16</button>
+      </div>
+      <button class="key-button primary" id="export" type="button">Download MP4<span aria-hidden="true">↓</span></button>
+    </div>
+    <p class="status" id="status" aria-live="polite"></p>
+    <p class="credit">Idea and approach from <a href="https://www.avivashishta.com/blog/github-wrapped-video-webgl" target="_blank" rel="noopener noreferrer">Avi Vashishta's GitHub Wrapped</a>. Counts come from my public contribution calendar; private repositories are left out.</p>
+    <noscript><p class="noscript">The video needs JavaScript and WebGL. See my <a href="https://github.com/IbaadGEO">GitHub profile</a> instead.</p></noscript>
+  </main>
+</body>
+</html>
